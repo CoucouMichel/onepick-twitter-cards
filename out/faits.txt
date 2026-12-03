@@ -1,7 +1,7 @@
-Récap 2026-12-01 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-02 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Borussia Mönchengladbach 1-2 Darmstadt 98 · pick SV Darmstadt 98 · cote 6.40 · +74 pts · LuchoLapin  (1 joueur)
-#2    : Holstein Kiel 5-2 Köln · pick Holstein Kiel · cote 3.29 · +58 pts · brz777
-#3    : Bayern Munich 6-1 Hertha Berlin · pick Bayern Munich · cote 1.11 · +41 pts · MrleMime, Vairellinho, Fabinho31, KingDLM, Estel
-#4    : Coventry 2-0 Ipswich · pick Coventry · cote 2.24 · +37 pts · Vitriol, Gast, SamLyon, Matouuu, louis2, Josay, Timwololo
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 43 joueurs, 43 picks réglés sur 6 matchs, 37 gagnants (86%), 1178 pts distribués
+Héros : Como 0-2 Cremonese · pick Cremonese · cote 16.00 · +175 pts · PERSONNE ne l'avait pické  (0 joueur)
+#2    : Eintracht Frankfurt 5-2 Borussia Dortmund · pick Eintracht Frankfurt · cote 3.60 · +61 pts · Daf
+#3    : Bayer Leverkusen 4-5 RB Leipzig · pick RB Leipzig · cote 3.60 · +61 pts · PERSONNE ne l'avait pické
+#4    : Real Sociedad 0-4 Real Madrid · pick Real Madrid · cote 1.43 · +49 pts · Momo69, Larsouille, Vairellinho, Timwololo
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 44 joueurs, 44 picks réglés sur 14 matchs, 26 gagnants (59%), 1054 pts distribués
