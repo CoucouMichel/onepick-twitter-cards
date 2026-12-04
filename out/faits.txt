@@ -1,7 +1,8 @@
-Récap 2026-12-02 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-03 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Como 0-2 Cremonese · pick Cremonese · cote 16.00 · +175 pts · PERSONNE ne l'avait pické  (0 joueur)
-#2    : Eintracht Frankfurt 5-2 Borussia Dortmund · pick Eintracht Frankfurt · cote 3.60 · +61 pts · Daf
-#3    : Bayer Leverkusen 4-5 RB Leipzig · pick RB Leipzig · cote 3.60 · +61 pts · PERSONNE ne l'avait pické
-#4    : Real Sociedad 0-4 Real Madrid · pick Real Madrid · cote 1.43 · +49 pts · Momo69, Larsouille, Vairellinho, Timwololo
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 44 joueurs, 44 picks réglés sur 14 matchs, 26 gagnants (59%), 1054 pts distribués
+Héros : New England Revolution 2-1 Philadelphia Union · pick New England Revolution · cote 3.00 · +40 pts · Larsouille, KingDLM, Josay  (3 joueurs)
+#2    : St. Louis City 1-0 Los Angeles · pick St. Louis City SC · cote 2.65 · +37 pts · PERSONNE ne l'avait pické
+#3    : San Jose Earthquakes 3-1 Houston Dynamo · pick San Jose Earthquakes · cote 2.05 · +36 pts · Vitriol, louis2, Tomtom91, TontonMoom
+#4    : Tottenham 1-1 Fulham · pick Fulham · cote 3.97 · +35 pts · SamLyon, Annak
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 44 joueurs, 44 picks réglés sur 5 matchs, 28 gagnants (64%), 999 pts distribués
+Pas de braquage (aucun pick gagnant à cote >= 4).
