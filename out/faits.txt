@@ -1,8 +1,7 @@
-Récap 2026-12-03 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-04 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : New England Revolution 2-1 Philadelphia Union · pick New England Revolution · cote 3.00 · +40 pts · Larsouille, KingDLM, Josay  (3 joueurs)
-#2    : St. Louis City 1-0 Los Angeles · pick St. Louis City SC · cote 2.65 · +37 pts · PERSONNE ne l'avait pické
-#3    : San Jose Earthquakes 3-1 Houston Dynamo · pick San Jose Earthquakes · cote 2.05 · +36 pts · Vitriol, louis2, Tomtom91, TontonMoom
-#4    : Tottenham 1-1 Fulham · pick Fulham · cote 3.97 · +35 pts · SamLyon, Annak
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 44 joueurs, 44 picks réglés sur 5 matchs, 28 gagnants (64%), 999 pts distribués
-Pas de braquage (aucun pick gagnant à cote >= 4).
+Héros : Bologna 1-0 AS Roma · pick Bologna · cote 4.40 · +54 pts · PERSONNE ne l'avait pické  (0 joueur)
+#2    : Boulogne 4-3 Pau FC · pick Boulogne · cote 2.33 · +43 pts · PERSONNE ne l'avait pické
+#3    : Clermont Foot 0-3 Metz · pick Metz · cote 2.20 · +42 pts · PERSONNE ne l'avait pické
+#4    : Sporting CP 3-2 Marítimo · pick Sporting CP · cote 1.18 · +37 pts · brz777, Liwoj, Bastien75, Seb20, OlivierQuint, Binks
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 45 joueurs, 45 picks réglés sur 13 matchs, 25 gagnants (56%), 975 pts distribués
