@@ -1,7 +1,8 @@
-Récap 2026-12-06 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-07 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Atlético Madrid 5-6 Real Betis · pick Real Betis · cote 4.90 · +79 pts · JerryDje  (1 joueur)
-#2    : GO Ahead Eagles 3-2 Twente · pick GO Ahead Eagles · cote 5.00 · +65 pts · PERSONNE ne l'avait pické  [BRAQUAGE]
-#3    : Elversberg 5-2 Stuttgart · pick SV Elversberg · cote 3.55 · +61 pts · PERSONNE ne l'avait pické
-#4    : Wolfsburg 0-3 Magdeburg · pick FC Magdeburg · cote 3.90 · +59 pts · PERSONNE ne l'avait pické
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 44 joueurs, 44 picks réglés sur 23 matchs, 25 gagnants (57%), 1069 pts distribués
+Héros : Sevilla 6-1 Malaga · pick Sevilla · cote 1.45 · +45 pts · MrleMime, Fito, Vitriol, JerryDje, Bastien75, thibautmr, Estel, Josay, Djeygaming  (9 joueurs)
+#2    : Burgos 4-3 Cadiz · pick Burgos · cote 1.79 · +38 pts · Momo69, Annak, Wat, Ledoux, TontonMoom
+#3    : Alverca 4-2 Moreirense · pick Alverca · cote 1.81 · +38 pts · Larsouille, Fabinho31, Timwololo
+#4    : Cordoba 4-1 Las Palmas · pick Cordoba · cote 1.71 · +37 pts · Vairellinho, Liwoj
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 45 joueurs, 45 picks réglés sur 8 matchs, 30 gagnants (67%), 1295 pts distribués
+Pas de braquage (aucun pick gagnant à cote >= 4).
