@@ -1,8 +1,7 @@
-Récap 2026-12-07 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-08 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Sevilla 6-1 Malaga · pick Sevilla · cote 1.45 · +45 pts · MrleMime, Fito, Vitriol, JerryDje, Bastien75, thibautmr, Estel, Josay, Djeygaming  (9 joueurs)
-#2    : Burgos 4-3 Cadiz · pick Burgos · cote 1.79 · +38 pts · Momo69, Annak, Wat, Ledoux, TontonMoom
-#3    : Alverca 4-2 Moreirense · pick Alverca · cote 1.81 · +38 pts · Larsouille, Fabinho31, Timwololo
-#4    : Cordoba 4-1 Las Palmas · pick Cordoba · cote 1.71 · +37 pts · Vairellinho, Liwoj
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 45 joueurs, 45 picks réglés sur 8 matchs, 30 gagnants (67%), 1295 pts distribués
-Pas de braquage (aucun pick gagnant à cote >= 4).
+Héros : Bayern Munich 3-5 Slavia Praha · pick Slavia Praha · cote 10.50 · +130 pts · PERSONNE ne l'avait pické  (0 joueur)
+#2    : Swansea 1-2 Bolton · pick Bolton · cote 4.40 · +54 pts · PERSONNE ne l'avait pické
+#3    : Carrarese 2-0 Pisa · pick Carrarese · cote 3.30 · +48 pts · Daf, Cariouf
+#4    : Vicenza Virtus 1-4 Mantova · pick Mantova · cote 2.43 · +44 pts · JerryDje, YassY, Josay
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 46 joueurs, 46 picks réglés sur 15 matchs, 19 gagnants (41%), 1100 pts distribués
