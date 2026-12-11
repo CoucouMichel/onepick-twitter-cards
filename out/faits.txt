@@ -1,7 +1,7 @@
-Récap 2026-12-09 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-10 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Liverpool 1-2 Porto · pick FC Porto · cote 5.78 · +68 pts · Larsouille, Bobiche  (2 joueurs)
-#2    : Granada 0-2 Tenerife · pick Tenerife · cote 4.30 · +58 pts · PERSONNE ne l'avait pické
-#3    : Stuttgart 0-1 Lille · pick Lille · cote 4.20 · +52 pts · LuchoLapin
-#4    : Arsenal 2-4 Real Madrid · pick Real Madrid · cote 2.89 · +49 pts · Le boulet, Tomtom91
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 44 joueurs, 44 picks réglés sur 18 matchs, 11 gagnants (25%), 773 pts distribués
+Héros : Bournemouth 2-3 Viktoria Plzeň · pick Viktoria Plzeň · cote 11.38 · +129 pts · PERSONNE ne l'avait pické  (0 joueur)
+#2    : Hajduk Split 0-4 Nordsjaelland · pick FC Nordsjaelland · cote 3.00 · +55 pts · PERSONNE ne l'avait pické
+#3    : Aarhus 1-0 Twente · pick Aarhus GF · cote 4.20 · +52 pts · Murmure
+#4    : Benfica 6-1 OFI Crete · pick Benfica · cote 1.11 · +51 pts · attendezlacreme, Wat, Momo69, FaRock, Bastien75, Fabinho31, Binks
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 46 joueurs, 46 picks réglés sur 22 matchs, 33 gagnants (72%), 1387 pts distribués
