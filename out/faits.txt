@@ -1,7 +1,7 @@
-Récap 2026-12-12 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-13 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Stade Brestois 29 0-1 Troyes · pick Estac Troyes · cote 4.80 · +58 pts · PERSONNE ne l'avait pické  (0 joueur)
-#2    : Malaga 0-6 Barcelona · pick Barcelona · cote 1.14 · +56 pts · Cariouf, Josay
-#3    : Köln 4-1 RB Leipzig · pick FC Koln · cote 3.52 · +55 pts · PERSONNE ne l'avait pické
-#4    : Holstein Kiel 4-0 Hannover 96 · pick Holstein Kiel · cote 2.48 · +50 pts · Larsouille
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 50 joueurs, 50 picks réglés sur 26 matchs, 22 gagnants (44%), 1193 pts distribués
+Héros : Hoffenheim 3-1 Bayern Munich · pick 1899 Hoffenheim · cote 5.00 · +65 pts · PERSONNE ne l'avait pické  (0 joueur)
+#2    : Coventry 0-6 Aston Villa · pick Aston Villa · cote 1.92 · +64 pts · FaRock
+#3    : Groningen 6-5 Feyenoord · pick Groningen · cote 3.35 · +64 pts · PERSONNE ne l'avait pické
+#4    : Parma 1-0 Fiorentina · pick Parma · cote 4.66 · +57 pts · PERSONNE ne l'avait pické
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 51 joueurs, 51 picks réglés sur 30 matchs, 35 gagnants (69%), 1416 pts distribués
