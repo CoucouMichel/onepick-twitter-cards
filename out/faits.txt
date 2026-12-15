@@ -1,7 +1,7 @@
-Récap 2026-12-14 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-15 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Juventus 1-2 Monza · pick Monza · cote 6.68 · +77 pts · PERSONNE ne l'avait pické  (0 joueur)
-#2    : Hull City 2-0 Tottenham · pick Hull City · cote 4.60 · +61 pts · FaRock, OlivierQuint, Cariouf, Murmure
-#3    : Gazişehir Gaziantep 1-3 Besiktas · pick Besiktas · cote 1.37 · +39 pts · Momo69, Bastien75, CoucouMichel, Binks, Josay
-#4    : Atalanta 3-0 Genoa · pick Atalanta · cote 1.80 · +38 pts · Vitriol, Pepper57, Le Snake, Djeygaming
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 51 joueurs, 51 picks réglés sur 8 matchs, 18 gagnants (35%), 1122 pts distribués
+Héros : Europa 1-0 Malaga · pick Europa · cote 4.50 · +55 pts · CoucouMichel, Bobiche  (2 joueurs)
+#2    : Manchester City 5-0 Bradford · pick Manchester City · cote 1.10 · +51 pts · YassY, YoungMcCaffrey, Larsouille, Liwoj, Cariouf, Le Snake, Annak, FaRock, Bastien75, thibautmr, Tomtom91, Fabinho31, Binks, Estel, Josay, Djeygaming
+#3    : Bologna 1-1 Palermo · pick Palermo · cote 5.23 · +41 pts · Gast, Daf, JerryDje, Murmure
+#4    : Zamora 0-3 Real Betis · pick Real Betis · cote 1.40 · +34 pts · Vitriol, LuchoLapin
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 51 joueurs, 51 picks réglés sur 7 matchs, 28 gagnants (55%), 1474 pts distribués
