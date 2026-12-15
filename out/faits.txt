@@ -1,7 +1,7 @@
-Récap 2026-12-13 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-14 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Hoffenheim 3-1 Bayern Munich · pick 1899 Hoffenheim · cote 5.00 · +65 pts · PERSONNE ne l'avait pické  (0 joueur)
-#2    : Coventry 0-6 Aston Villa · pick Aston Villa · cote 1.92 · +64 pts · FaRock
-#3    : Groningen 6-5 Feyenoord · pick Groningen · cote 3.35 · +64 pts · PERSONNE ne l'avait pické
-#4    : Parma 1-0 Fiorentina · pick Parma · cote 4.66 · +57 pts · PERSONNE ne l'avait pické
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 51 joueurs, 51 picks réglés sur 30 matchs, 35 gagnants (69%), 1416 pts distribués
+Héros : Juventus 1-2 Monza · pick Monza · cote 6.68 · +77 pts · PERSONNE ne l'avait pické  (0 joueur)
+#2    : Hull City 2-0 Tottenham · pick Hull City · cote 4.60 · +61 pts · FaRock, OlivierQuint, Cariouf, Murmure
+#3    : Gazişehir Gaziantep 1-3 Besiktas · pick Besiktas · cote 1.37 · +39 pts · Momo69, Bastien75, CoucouMichel, Binks, Josay
+#4    : Atalanta 3-0 Genoa · pick Atalanta · cote 1.80 · +38 pts · Vitriol, Pepper57, Le Snake, Djeygaming
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 51 joueurs, 51 picks réglés sur 8 matchs, 18 gagnants (35%), 1122 pts distribués
