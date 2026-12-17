@@ -1,7 +1,7 @@
-Récap 2026-12-15 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-16 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Europa 1-0 Malaga · pick Europa · cote 4.50 · +55 pts · CoucouMichel, Bobiche  (2 joueurs)
-#2    : Manchester City 5-0 Bradford · pick Manchester City · cote 1.10 · +51 pts · YassY, YoungMcCaffrey, Larsouille, Liwoj, Cariouf, Le Snake, Annak, FaRock, Bastien75, thibautmr, Tomtom91, Fabinho31, Binks, Estel, Josay, Djeygaming
-#3    : Bologna 1-1 Palermo · pick Palermo · cote 5.23 · +41 pts · Gast, Daf, JerryDje, Murmure
-#4    : Zamora 0-3 Real Betis · pick Real Betis · cote 1.40 · +34 pts · Vitriol, LuchoLapin
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 51 joueurs, 51 picks réglés sur 7 matchs, 28 gagnants (55%), 1474 pts distribués
+Héros : Rayo Majadahonda 2-1 Osasuna · pick Rayo Majadahonda · cote 5.00 · +60 pts · PERSONNE ne l'avait pické  (0 joueur)
+#2    : Arosa 0-5 Atlético Madrid · pick Atlético Madrid · cote 1.20 · +52 pts · Bobiche, Cariouf, YoungMcCaffrey, Pepper57, Le boulet, Bastien75, thibautmr, Zinz9301, OlivierQuint, Tomtom91, Ledoux
+#3    : Girona 0-3 Alavés · pick Alavés · cote 2.46 · +45 pts · PERSONNE ne l'avait pické
+#4    : Liverpool 4-2 Bournemouth · pick Liverpool · cote 1.70 · +37 pts · attendezlacreme, Liwoj, YassY, Fabinho31
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 50 joueurs, 50 picks réglés sur 10 matchs, 36 gagnants (72%), 1360 pts distribués
