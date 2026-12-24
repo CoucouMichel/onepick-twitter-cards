@@ -1,7 +1,8 @@
-Récap 2026-12-22 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
+Récap 2026-12-23 : /home/runner/work/onepick-twitter-cards/onepick-twitter-cards/out/recap.png
 --- FAITS pour le texte du post ---
-Héros : Inter 1-2 Lazio · pick Lazio · cote 5.00 · +60 pts · CoucouMichel, Pekilaloose, brz777, Daf, Nekiol, Melona, James19, Cariouf, KingDLM, YoungMcCaffrey, TontonMoom, action bronson  (12 joueurs)
-#2    : Braga 3-2 Académico Viseu · pick SC Braga · cote 1.35 · +29 pts · attendezlacreme, Vitriol, Pepper57, FaRock, Gitano, Seb20, Hatim10, YassY, Estel, Djeygaming, Yuri 2K
-#3    : Sporting CP 3-1 Estoril · pick Sporting CP · cote 1.18 · +27 pts · Medali66, Captain Amerigo, Psykokwak, Momo69, JerryDje, Bastien75, Wat, thibautmr, Simonl56, Zinz9301, OlivierQuint, Tomtom91, Fabinho31, Le Snake, Ledoux, Binks, Josay, Timwololo, Bobiche, Flamkiche
-#4    : Mansfield Town 1-1 Leyton Orient · pick Mansfield Town FC · cote 1.97 · +25 pts · Gast, Viking FK FR, Annak, SamLyon, Liwoj, Riton, Matouuu, louis2, LuchoLapin
-Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 63 joueurs, 63 picks réglés sur 4 matchs, 43 gagnants (68%), 1843 pts distribués
+Héros : Al-Masry 5-2 El Gouna · pick Al-Masry SC · cote 1.53 · +40 pts · Momo69, thibautmr, Seb20, OlivierQuint, Le Snake, Estel, Djeygaming  (7 joueurs)
+#2    : Renaissance Berkane 1-1 WS Temara · pick WS Temara · cote 7.00 · +40 pts · Hatim10
+#3    : Smouha 0-0 Pyramids · pick Smouha SC · cote 5.90 · +35 pts · brz777
+#4    : Zamalek 1-0 El Geish · pick Zamalek SC · cote 1.92 · +34 pts · Melona, KingDLM, Medali66, SamLyon, JerryDje, Riton, James19, Timwololo
+Chiffres (la carte n'affiche pas le nombre de joueurs ; les pseudos, eux, sont cités) : 63 joueurs, 63 picks réglés sur 7 matchs, 26 gagnants (41%), 1487 pts distribués
+Pas de braquage (aucun pick gagnant à cote >= 4).
